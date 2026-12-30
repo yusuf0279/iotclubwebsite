@@ -2,9 +2,9 @@
 
 import { useEffect, useState } from "react";
 
-const EVENT_NAME = "Carnival";
-const EVENT_DATE_LABEL = "Wednesday 18 November 2026, 5:00 pm (UAE time)";
-const EVENT_TIMESTAMP = new Date("2026-11-18T17:00:00+04:00").getTime();
+const EVENT_NAME = "Summer Week of Welcome";
+const EVENT_DATE_LABEL = "Monday 11 January 2027, 10:00 am (UAE time)";
+const EVENT_TIMESTAMP = new Date("2027-01-11T10:00:00+04:00").getTime();
 
 type Remaining = { days: number; hours: number; minutes: number; seconds: number };
 

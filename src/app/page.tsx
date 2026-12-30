@@ -52,11 +52,9 @@ export default function HomePage() {
             <ButtonLink href="/news" variant="ghost">
               Read the news
             </ButtonLink>
-            {/* Capybara Hunt button hidden for now; /capybara-hunt itself is untouched
             <ButtonLink href="/capybara-hunt" variant="ghost" prefetch={false}>
               Capybara Hunt
             </ButtonLink>
-            */}
           </div>
         </div>
 
